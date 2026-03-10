@@ -1,0 +1,79 @@
+- firstName: Ivan
+  lastName: Petrov
+  address:
+    street: Lenina Street
+    city: Moscow
+    zipCode: 101000
+    country: Russia
+
+- firstName: Anna
+  lastName: Sidorova
+  address:
+    street: Nevsky Prospect
+    city: Saint Petersburg
+    zipCode: 190000
+    country: Russia
+
+- firstName: Dmitry
+  lastName: Ivanov
+  address:
+    street: Baumana Street
+    city: Kazan
+    zipCode: 420000
+    country: Russia
+
+- firstName: Elena
+  lastName: Smirnova
+  address:
+    street: Mira Avenue
+    city: Novosibirsk
+    zipCode: 630000
+    country: Russia
+
+- firstName: Pavel
+  lastName: Kozlov
+  address:
+    street: Pobedy Street
+    city: Yekaterinburg
+    zipCode: 620000
+    country: Russia
+
+- firstName: Olga
+  lastName: Morozova
+  address:
+    street: Gagarina Street
+    city: Samara
+    zipCode: 443000
+    country: Russia
+
+- firstName: Sergey
+  lastName: Volkov
+  address:
+    street: Sovetskaya Street
+    city: Omsk
+    zipCode: 644000
+    country: Russia
+
+- firstName: Natalia
+  lastName: Fedorova
+  address:
+    street: Pushkina Street
+    city: Rostov-on-Don
+    zipCode: 344000
+    country: Russia
+
+- firstName: Andrey
+  lastName: Nikolaev
+  address:
+    street: Centralnaya Street
+    city: Ufa
+    zipCode: 450000
+    country: Russia
+
+- firstName: Maria
+  lastName: Orlova
+  address:
+    street: Lesnaya Street
+    city: Perm
+    zipCode: 614000
+    country: Russia
